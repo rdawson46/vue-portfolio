@@ -26,9 +26,4 @@ dist-ssr
 
 .vscode
 HelloWorld.vue
-README.md
-todo.todo
-.firebaserc
-firebase.json
-.firebase
-ideas.txt
+.firebase/
