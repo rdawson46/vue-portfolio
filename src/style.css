@@ -12,7 +12,6 @@
     --text-muted: #BCB1A2;
     --background: #1A1614;
     --card-background: #231E1B;
-    --card-hover: #2B2521;
     --primary: #C86446;
     --primary-hover: #D77659;
     --secondary: #D4A373;
@@ -24,7 +23,6 @@
 
     /* Bento Grid Geometry */
     --radius-sm: 8px;
-    --radius-md: 14px;
     --radius-lg: 20px;
     --radius-pill: 9999px;
     --shadow-card: 0 10px 30px -10px rgba(0, 0, 0, 0.4);
